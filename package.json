@@ -13,9 +13,5 @@
     "bulma": "^1.0.4",
     "leaflet": "^1.9.4",
     "sass": "^1.108.2"
-  },
-  "main": "index.js",
-  "keywords": [],
-  "author": "",
-  "license": "ISC"
+  }
 }
