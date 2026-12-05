@@ -1,0 +1,21 @@
+{
+  "name": "farm-field-log",
+  "version": "1.0.0",
+  "description": "Vegetable field history log (Single Page Application)",
+  "type": "module",
+  "scripts": {
+    "sass": "sass --watch src/scss/main.scss src/css/main.css",
+    "build": "sass --quiet-deps --silence-deprecation=import src/scss/main.scss src/css/main.css",
+    "docs": "mkdir -p docs && rm -rf docs/* && cp -r src/* docs/"
+  },
+  "devDependencies": {
+    "@fortawesome/fontawesome-free": "^7.3.1",
+    "bulma": "^1.0.4",
+    "leaflet": "^1.9.4",
+    "sass": "^1.108.2"
+  },
+  "main": "index.js",
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}
